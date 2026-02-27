@@ -1,0 +1,24 @@
+{
+  "name": "ella-modelo-portfolio",
+  "version": "1.0.0",
+  "description": "Portafolio profesional de modelo con Next.js y Tailwind CSS",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "next": "^15.1.0",
+    "styled-components": "^6.1.13"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.14",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^15.1.0"
+  }
+}
